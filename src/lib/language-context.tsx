@@ -7,8 +7,8 @@ type Language = "en" | "th";
 
 interface Translations {
     [key: string]: {
-        en: string;
-        th: string;
+        en: any;
+        th: any;
     };
 }
 
@@ -19,7 +19,7 @@ const translations: Translations = translationsData;
 interface LanguageContextType {
     language: Language;
     setLanguage: (lang: Language) => void;
-    t: (key: string) => string;
+    t: (key: string) => any;
 }
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);

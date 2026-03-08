@@ -79,14 +79,14 @@ export function Experience() {
                                 <h4 className="text-lg font-medium text-muted-foreground mb-6 uppercase tracking-wider">{exp.company}</h4>
 
                                 <div className="space-y-6">
-                                    {exp.description.split('\n\n').map((item, index) => {
+                                    {(exp.description as string).split('\n\n').map((item: string, index: number) => {
                                         if (item.startsWith('###')) {
                                             const [title, ...content] = item.replace('### ', '').split('\n');
                                             return (
                                                 <div key={index} className="space-y-2">
                                                     <h5 className="text-primary font-bold text-sm uppercase tracking-widest">{title}</h5>
                                                     <div className="text-muted-foreground leading-relaxed pl-4 border-l border-primary/20">
-                                                        {content.join('\n').split('\n').map((line, lIdx) => (
+                                                        {content.join('\n').split('\n').map((line: string, lIdx: number) => (
                                                             <div key={lIdx} className="mb-1">
                                                                 {line.startsWith('- ') ? (
                                                                     <span className="flex items-start gap-2">
