@@ -1,0 +1,326 @@
+{
+    "nav_about": {
+        "en": "About",
+        "th": "เกี่ยวกับ"
+    },
+    "nav_experience": {
+        "en": "Experience",
+        "th": "ประสบการณ์"
+    },
+    "nav_skills": {
+        "en": "Skills",
+        "th": "ทักษะ"
+    },
+    "nav_projects": {
+        "en": "Projects",
+        "th": "ผลงาน"
+    },
+    "nav_contact": {
+        "en": "Contact",
+        "th": "ติดต่อ"
+    },
+    "hero_available": {
+        "en": "Ready to start work immediately",
+        "th": "พร้อมเริ่มงาน"
+    },
+    "hero_title_1": {
+        "en": "Pongsakon",
+        "th": "พงศกร"
+    },
+    "hero_title_2": {
+        "en": "Chunchamfa.",
+        "th": "จันทร์แจ่มฟ้า"
+    },
+    "hero_subtitle": {
+        "en": "Mobile & Web Developer",
+        "th": "นักพัฒนาโมบายและเว็บ"
+    },
+    "hero_view_projects": {
+        "en": "View Projects",
+        "th": "ดูผลงาน"
+    },
+    "hero_download_cv": {
+        "en": "Download CV",
+        "th": "ดาวน์โหลด CV"
+    },
+    "hero_projects_stat": {
+        "en": "Projects Completed",
+        "th": "ผลงานทั้งหมด"
+    },
+    "hero_years_stat": {
+        "en": "Years Experience",
+        "th": "ประสบการณ์การทำงาน"
+    },
+    "hero_satisfaction_stat": {
+        "en": "Client Satisfaction",
+        "th": "ความพึงพอใจของลูกค้า"
+    },
+    "about_title": {
+        "en": "About Me",
+        "th": "เกี่ยวกับฉัน"
+    },
+    "about_description": {
+        "en": "I am a enthusiastic individual who values a vibrant and engaging work environment. I am dedicated, adaptable, and excel in overcoming challenges. With a strong passion for continuous learning and self-improvement, my ultimate aspiration is to advance as a proficient Full Stack Developer.",
+        "th": "ฉันเป็นคนที่กระตือรือร้นและให้ความสำคัญกับสภาพแวดล้อมการทำงานที่มีชีวิตชีวาและน่าดึงดูด ฉันมีความมุ่งมั่น ปรับตัวเก่ง และมีความเชี่ยวชาญในการเอาชนะความท้าทาย ด้วยความหลงใหลในการเรียนรู้อย่างต่อเนื่องและการพัฒนาตนเอง ความมุ่งหวังสูงสุดของฉันคือการก้าวไปสู่การเป็นนักพัฒนา Full Stack ที่มีความเชี่ยวชาญ"
+    },
+    "about_education_title": {
+        "en": "EDUCATION",
+        "th": "การศึกษา"
+    },
+    "about_education_degree": {
+        "en": "Programmer & Application Developer",
+        "th": "นักเขียนโปรแกรมและนักพัฒนาแอปพลิเคชัน"
+    },
+    "about_education_uni": {
+        "en": "@PNRU UNIVERSITY 3.32",
+        "th": "@มหาวิทยาลัยราชภัฏพระนคร 3.32"
+    },
+    "about_bootcamp_title": {
+        "en": "BOOTCAMP KASEM BUNDIT UNIVERSITY",
+        "th": "บูทแคมป์ มหาวิทยาลัยเกษมบัณฑิต"
+    },
+    "about_bootcamp_desc": {
+        "en": "Training On Application Development On Smart Phone Program (Mobile Developer)",
+        "th": "โครงการฝึกอบรมการพัฒนาแอปพลิเคชันบนสมาร์ทโฟน (นักพัฒนาโมบาย)"
+    },
+    "about_bootcamp_period": {
+        "en": "May 2022 - Aug 2022",
+        "th": "พฤษภาคม 2022 - สิงหาคม 2022"
+    },
+    "about_feature_clean_code": {
+        "en": "Clean Code",
+        "th": "โค้ดที่สะอาด"
+    },
+    "about_feature_clean_code_desc": {
+        "en": "Writing maintainable, scalable, and efficient code is my top priority.",
+        "th": "การเขียนโค้ดที่บำรุงรักษาง่าย ขยายขนาดได้ และมีประสิทธิภาพคือความ प्राथमिकता สูงสุดของฉัน"
+    },
+    "about_feature_ui_ux": {
+        "en": "Modern UI/UX",
+        "th": "UI/UX ที่ทันสมัย"
+    },
+    "about_feature_ui_ux_desc": {
+        "en": "Designing interfaces that are not only beautiful but also intuitive to use.",
+        "th": "การออกแบบอินเทอร์เฟซที่ไม่เพียงแต่สวยงาม แต่ยังใช้งานง่ายอีกด้วย"
+    },
+    "about_feature_performance": {
+        "en": "Performance",
+        "th": "ประสิทธิภาพ"
+    },
+    "about_feature_performance_desc": {
+        "en": "Optimizing every aspect of the web app for speed and responsiveness.",
+        "th": "การเพิ่มประสิทธิภาพทุกส่วนของเว็บแอปเพื่อความเร็วและการตอบสนอง"
+    },
+    "skills_title": {
+        "en": "Technical Skills",
+        "th": "ทักษะทางเทคนิค"
+    },
+    "skills_basic_knowledge": {
+        "en": " (Basic Knowledge)",
+        "th": " (มีความรู้และเข้าใจพื้นฐาน)"
+    },
+    "skills_category_web_fullstack": {
+        "en": "Web & Full-Stack Development",
+        "th": "พัฒนาเว็บและฟูลสแต็ค (Web & Full-Stack)"
+    },
+    "skills_category_framework": {
+        "en": "Frameworks & Tools",
+        "th": "เฟรมเวิร์กและเครื่องมือ (Frameworks)"
+    },
+    "skills_category_mobile": {
+        "en": "Mobile Development",
+        "th": "พัฒนาโมบายแอปพลิเคชัน"
+    },
+    "skills_category_design": {
+        "en": "Design & Creatives",
+        "th": "การออกแบบและสร้างสรรค์ (Design)"
+    },
+    "skills_category_tools": {
+        "en": "Development Tools",
+        "th": "เครื่องมือในการพัฒนา (Tools)"
+    },
+    "skills_ai_title": {
+        "en": "AI-Augmented Developer",
+        "th": "AI-Augmented Developer"
+    },
+    "skills_ai_desc": {
+        "en": "Ability to leverage AI tools to maximize work efficiency across programming, design, content creation, and technical problem solving.",
+        "th": "มีความสามารถในการใช้งานเครื่องมือ AI เพื่อเพิ่มประสิทธิภาพในการทำงานได้อย่างเต็มประสิทธิภาพ โดยสามารถนำ AI มาช่วยในกระบวนการทำงานต่าง ๆ เช่น การพัฒนาโปรแกรม การออกแบบ การสร้างคอนเทนต์ และการแก้ปัญหาเชิงเทคนิค เพื่อช่วยลดระยะเวลาในการทำงานและเพิ่มคุณภาพของผลงาน"
+    },
+    "skills_ai_items": {
+        "en": [
+            "Code development & technical troubleshooting",
+            "UI/UX creation and enhancement",
+            "Idea generation and content creation",
+            "Data analysis and workflow optimization",
+            "Boosting productivity in project development"
+        ],
+        "th": [
+            "การช่วยพัฒนาโค้ดและแก้ปัญหาทางเทคนิค",
+            "การสร้างและปรับปรุง UI/UX",
+            "การสร้างไอเดียและคอนเทนต์",
+            "การวิเคราะห์ข้อมูลและปรับปรุง Workflow",
+            "การเพิ่ม Productivity ในกระบวนการพัฒนาโปรเจค"
+        ]
+    },
+    "skills_ai_footer": {
+        "en": "Deep understanding of AI-assisted workflows to unlock maximum potential in real-world application.",
+        "th": "มีความเข้าใจในการใช้ AI เป็นเครื่องมือช่วยงาน (AI-assisted workflow) เพื่อดึงศักยภาพของเครื่องมือให้เกิดประโยชน์สูงสุดในการทำงานจริง"
+    },
+    "exp_title": {
+        "en": "Experience",
+        "th": "ประสบการณ์"
+    },
+    "exp_period_2years": {
+        "en": "2 year of experience",
+        "th": "ประสบการณ์ 2 ปี"
+    },
+    "exp_mobile_dev": {
+        "en": "Mobile Developer",
+        "th": "นักพัฒนาโมบาย"
+    },
+    "exp_desc": {
+        "en": "### UX/UI\nFront-End Development Registration / Login / Forgot Password / Authenticator / Home / Store / Setting / User Profile / Cart / Payment / Chat / Map / Error Handling / Customization UI\n\n### API Integration\nConnect Databases, Implement Authentication, Management Payment Systems Connect (TrueMoney / Mobile Banking / Credit card / QR Payment), Query Request, Method GET POST PUT DELETE, Real-time Connect, DeepLink In App & Out App, Notification\n\n### State Management\nAPI Integration and State Management, State Transitions and Status Handling, UI Responsiveness and Functionality, Navigation and Action Handling, Error and Exception Management, Data Persistence and State Sharing, Optimization and Real-time Updates, Form and Input Management, Get X / Bloc / Cubit / Provider",
+        "th": "### UX/UI\nการพัฒนา Front-End การลงทะเบียน / เข้าสู่ระบบ / ลืมรหัสผ่าน / ตัวยืนยันตัวตน / หน้าหลัก / ร้านค้า / การตั้งค่า / โปรไฟล์ผู้ใช้ / รถเข็น / การชำระเงิน / แชท / แผนที่ / การจัดการข้อผิดพลาด / การปรับแต่ง UI\n\n### API Integration\nเชื่อมต่อฐานข้อมูล, การตรวจสอบสิทธิ์, การจัดการระบบชำระเงิน (TrueMoney / โมบายแบงก์กิ้ง / บัตรเครดิต / ชำระผ่าน QR), การส่งคำขอข้อมูล, Method GET POST PUT DELETE, การเชื่อมต่อแบบเรียลไทม์, DeepLink ทั้งภายในและภายนอกแอป, การแจ้งเตือน\n\n### State Management\nการรวม API และการจัดการสถานะ, การเปลี่ยนสถานะและการจัดการสถานะ, การตอบสนองและฟังก์ชันการทำงานของ UI, การนำทางและการจัดการการดำเนินการ, การจัดการข้อผิดพลาดและข้อยกเว้น, การเก็บรักษาข้อมูลและการแชร์สถานะ, การเพิ่มประสิทธิภาพและการอัปเดตแบบเรียลไทม์, การจัดการฟอร์มและอินพุต, Get X / Bloc / Cubit / Provider"
+    },
+    "projects_title": {
+        "en": "Featured Projects",
+        "th": "ผลงานที่โดดเด่น"
+    },
+    "project_1_title": {
+        "en": "Web Application Quiz – Oligio Campaign",
+        "th": "Web Application Quiz – Oligio Campaign"
+    },
+    "project_1_desc": {
+        "en": "A high-performance quiz system for the Oligio brand, featuring mobile-responsive design, real-time results processing, and social media integration.",
+        "th": "ระบบแบบทดสอบประสิทธิภาพสูงสำหรับแบรนด์ Oligio มาพร้อมดีไซน์ที่รองรับมือถือ การประมวลผลผลลัพธ์แบบเรียลไทม์ และการเชื่อมต่อกับโซเชียลมีเดีย"
+    },
+    "project_2_title": {
+        "en": "EasyTopupGame - Game Service Platform",
+        "th": "EasyTopupGame – แพลตฟอร์มบริการเติมเกมและแอปพรีเมียม"
+    },
+    "project_2_desc": {
+        "en": "A full-featured game top-up and premium app rental platform with wallet system, payment integration, and administrative dashboard.",
+        "th": "แพลตฟอร์มให้บริการเติมเงินเกมและเช่าแอปพลิเคชันพรีเมียมแบบครบวงจร พร้อมระบบวอลเล็ต ระบบชำระเงิน และแดชบอร์ดดูแลระบบ"
+    },
+    "project_3_title": {
+        "en": "WebSellWeb - Template Marketplace",
+        "th": "WebSellWeb – แพลตฟอร์มจำหน่าย Website Template"
+    },
+    "project_3_desc": {
+        "en": "A marketplace platform for selling website templates, featuring product listings, secure payments, and instant digital delivery.",
+        "th": "แพลตฟอร์ม Marketplace สำหรับจำหน่ายเทมเพลตเว็บไซต์สำเร็จรูป พร้อมระบบชำระเงินและระบบดาวน์โหลดสินค้าดิจิทัล"
+    },
+    "exp_quiz_title": {
+        "en": "Web Application Developer (Oligio Campaign)",
+        "th": "นักพัฒนาเว็บแอปพลิเคชัน (Oligio Campaign)"
+    },
+    "exp_quiz_period": {
+        "en": "Project-based",
+        "th": "งานตามโปรเจกต์"
+    },
+    "exp_quiz_desc": {
+        "en": "### Responsibilities\n- Design and develop Mobile Responsive UI for the Quiz system.\n- Manage question display and lead flow from test start to results.\n- Implement scoring algorithms and result processing.\n- Multi-channel routing to LINE and Instagram based on campaign.\n- User source tracking (Tracking Source) for analytical insights.\n\n### Tech Stack & Deployment\n- Framework: Next.js\n- Backend/Service: Firebase\n- Hosting: Vercel with custom domain configuration and self-deployment.",
+        "th": "### หน้าที่และความรับผิดชอบ\n- ออกแบบและพัฒนา UI สำหรับระบบ Quiz ให้เป็น Mobile Responsive\n- จัดการการแสดงผลและ Flow ตั้งแต่เริ่มทำแบบทดสอบจนถึงการแสดงผลลัพธ์\n- พัฒนาระบบคำนวณคะแนนและประมวลผลคำตอบ\n- เชื่อมโยงเส้นทางการใช้งาน (Routing) ไปยัง LINE และ Instagram ตามแคมเปญ\n- จัดเก็บข้อมูลแหล่งที่มาของผู้ใช้งาน (Tracking Source) เพื่อใช้วิเคราะห์\n\n### Tech Stack & Deployment\n- Framework: Next.js\n- Backend/Service: Firebase\n- Hosting: Vercel พร้อมติดตั้ง Domain และตั้งค่า Deployment ด้วยตนเอง"
+    },
+    "exp_topup_title": {
+        "en": "Full-Stack Developer (EasyTopupGame)",
+        "th": "นักพัฒนา Full-Stack (EasyTopupGame)"
+    },
+    "exp_topup_desc": {
+        "en": "### Responsibilities\n- Design and develop UI/UX for the entire website, ensuring ease of use and responsive design for both Desktop and Mobile.\n- Design System Architecture for the Game Top-up and Premium App Rental platform.\n- Design and structure Database Schema for users, transactions, top-ups, and usage history.\n- Develop Authentication system (Login / Register / User Account Management).\n- Develop User Dashboard for managing user data and transaction history.\n- Create internal Wallet / Credit System for keeping track of credit points.\n- Develop Game Top-up System allowing users to utilize credits for game services.\n- Develop Premium Application Rental platform for premium app access.\n- Design and develop Payment Integration for topping up the system.\n- Develop Transaction Management system for storing and auditing transaction history.\n- Develop Order Processing Flow for managing orders and game top-up tasks.\n- Develop Admin Management Panel for managing users, game items, and transactions.\n- Manage API Integration with related game top-up services or systems.\n- Develop Security Layer to prevent unauthorized data access.\n- Develop Validation and Error Handling systems to enhance system stability.\n- Improve Performance Optimization for fast loading and concurrent user support.\n- Perform System Testing, Debugging, and Bug Fixing for correct system functionality.\n- Manage Deployment and Server Configuration for production use.\n- Manage Domain Configuration and Production Environment Setup.\n- Provide Maintenance and system updates after deployment.\n\n### Tech Stack\n- Frontend: Next.js\n- Backend / Database: Supabase\n- Hosting / Deployment: Vercel",
+        "th": "### หน้าที่และความรับผิดชอบ\n- ออกแบบและพัฒนา UI/UX ของเว็บไซต์ทั้งหมด ให้ใช้งานง่ายและรองรับการใช้งานทั้ง Desktop และ Mobile\n- ออกแบบ System Architecture ของแพลตฟอร์มสำหรับระบบเติมเกมและเช่าแอปพรีเมียม\n- ออกแบบและวางโครงสร้าง Database Schema สำหรับระบบผู้ใช้ ธุรกรรม การเติมเงิน และประวัติการใช้งาน\n- พัฒนาระบบ Authentication (Login / Register / User Account Management)\n- พัฒนาระบบ User Dashboard สำหรับจัดการข้อมูลผู้ใช้งานและประวัติการทำรายการ\n- สร้างระบบ Wallet / Credit System สำหรับเก็บแต้มเครดิตในระบบ\n- พัฒนาระบบ Game Top-up System ให้ผู้ใช้สามารถใช้เครดิตเพื่อเติมเกมได้\n- พัฒนาระบบ Premium Application Rental สำหรับเช่าใช้งานแอปพลิเคชันพรีเมียม\n- ออกแบบและพัฒนาระบบ Payment Integration สำหรับการเติมเงินเข้าสู่ระบบ\n- พัฒนาระบบ Transaction Management สำหรับจัดเก็บและตรวจสอบประวัติธุรกรรม\n- พัฒนาระบบ Order Processing Flow สำหรับจัดการคำสั่งซื้อและการเติมเกม\n- พัฒนาระบบ Admin Management Panel สำหรับจัดการผู้ใช้ รายการเกม และธุรกรรม\n- จัดการ API Integration กับบริการหรือระบบที่เกี่ยวข้องกับการเติมเกม\n- พัฒนา Security Layer สำหรับป้องกันการเข้าถึงข้อมูลโดยไม่ได้รับอนุญาต\n- พัฒนาระบบ Validation และ Error Handling เพื่อเพิ่มความเสถียรของระบบ\n- ปรับปรุง Performance Optimization ของเว็บไซต์เพื่อให้โหลดเร็วและรองรับผู้ใช้หลายคน\n- ทดสอบระบบ Debugging และ Bug Fixing เพื่อให้ระบบทำงานได้อย่างถูกต้อง\n- จัดการ Deployment และ Server Configuration สำหรับการใช้งานจริง\n- จัดการ Domain Configuration และ Production Environment Setup\n- ดูแล Maintenance และการอัปเดตระบบหลัง Deployment\n\n### Tech Stack\n- Frontend: Next.js\n- Backend / Database: Supabase\n- Hosting / Deployment: Vercel"
+    },
+    "exp_websell_title": {
+        "en": "Full-Stack Developer (WebSellWeb)",
+        "th": "นักพัฒนา Full-Stack (WebSellWeb)"
+    },
+    "exp_websell_desc": {
+        "en": "### Responsibilities\n- Design and develop UI/UX for the Template Marketplace platform.\n- Develop Template Listing System.\n- Develop Template Detail Page showcasing features and live demos.\n- Design and develop Product Management System for template management.\n- Develop User Authentication (Login / Register).\n- Develop User Dashboard for account management and purchase history.\n- Develop Shopping Cart and Order Management system.\n- Develop Payment Integration for template purchases.\n- Develop Digital Product Delivery for instant template downloads after payment.\n- Design and manage Database Structure for products, users, and orders.\n- Develop Product Categorization and Search System for easy discovery.\n- Develop Admin Management System for products and orders.\n- Improve Performance Optimization for efficiency and speed.\n- Develop Error Handling and Validation System for stability.\n- Perform System Testing, Debugging, and Bug Fixing.\n- Manage Deployment and Production Environment Setup.\n- Configure Domain and Hosting Environment.\n\n### Tech Stack\n- Frontend / Framework: Next.js\n- Backend / Database: Firebase\n- Hosting / Deployment: Vercel",
+        "th": "### หน้าที่และความรับผิดชอบ\n- ออกแบบและพัฒนา UI/UX ของแพลตฟอร์ม Marketplace สำหรับการจำหน่าย Website Templates\n- พัฒนา ระบบแสดงรายการสินค้า (Template Listing System)\n- พัฒนาระบบ Template Detail Page สำหรับแสดงรายละเอียด ฟีเจอร์ และตัวอย่างการใช้งาน\n- ออกแบบและพัฒนา Product Management System สำหรับจัดการรายการเทมเพลต\n- พัฒนาระบบ User Authentication (Login / Register)\n- พัฒนาระบบ User Dashboard สำหรับจัดการบัญชีผู้ใช้และประวัติการสั่งซื้อ\n- พัฒนาระบบ Shopping Cart และ Order Management\n- พัฒนาระบบ Payment Integration สำหรับการซื้อ Template\n- พัฒนาระบบ Digital Product Delivery สำหรับให้ผู้ใช้ดาวน์โหลด Template หลังจากชำระเงิน\n- ออกแบบและจัดการ Database Structure สำหรับข้อมูลสินค้า ผู้ใช้ และคำสั่งซื้อ\n- พัฒนาระบบ Product Categorization และ Search System เพื่อช่วยให้ผู้ใช้ค้นหา Template ได้ง่าย\n- พัฒนา Admin Management System สำหรับจัดการสินค้าและคำสั่งซื้อ\n- ปรับปรุง Performance Optimization เพื่อให้เว็บไซต์โหลดเร็วและใช้งานได้อย่างมีประสิทธิภาพ\n- พัฒนา Error Handling และ Validation System เพื่อเพิ่มความเสถียรของระบบ\n- ทดสอบระบบ Debugging และ Bug Fixing ก่อนนำขึ้นใช้งานจริง\n- จัดการ Deployment และ Production Environment Setup\n- ตั้งค่า Domain Configuration และ Hosting Environment\n\n### Tech Stack\n- Frontend / Framework: Next.js\n- Backend / Database: Firebase\n- Hosting / Deployment: Vercel"
+    },
+    "contact_title": {
+        "en": "Let's Connect",
+        "th": "มาเชื่อมต่อกัน"
+    },
+    "contact_subtitle": {
+        "en": "Have a project in mind or just want to say hi? Feel free to reach out. I'm always open to discussing new opportunities and creative ideas.",
+        "th": "มีโปรเจกต์อยู่ในใจหรือแค่ต้องการทักทาย? ส่งข้อความหาฉันได้เลย ฉันเปิดรับการพูดคุยเกี่ยวกับโอกาสใหม่ๆ และไอเดียสร้างสรรค์เสมอ"
+    },
+    "contact_name": {
+        "en": "Name",
+        "th": "ชื่อ"
+    },
+    "contact_name_placeholder": {
+        "en": "John Doe",
+        "th": "สมชาย ใจดี"
+    },
+    "contact_label_email": {
+        "en": "Email",
+        "th": "อีเมล"
+    },
+    "contact_email": {
+        "en": "Email",
+        "th": "อีเมล"
+    },
+    "contact_phone": {
+        "en": "Phone",
+        "th": "โทรศัพท์"
+    },
+    "contact_location": {
+        "en": "Location",
+        "th": "สถานที่"
+    },
+    "thailand": {
+        "en": "Bangkok, Thailand",
+        "th": "กรุงเทพฯ, ประเทศไทย"
+    },
+    "contact_subject": {
+        "en": "Subject",
+        "th": "หัวข้อ"
+    },
+    "contact_subject_placeholder": {
+        "en": "Project Inquiry",
+        "th": "สอบถามโปรเจกต์"
+    },
+    "contact_message": {
+        "en": "Message",
+        "th": "ข้อความ"
+    },
+    "contact_message_placeholder": {
+        "en": "Your message here...",
+        "th": "ระบุข้อความของคุณที่นี่..."
+    },
+    "contact_send": {
+        "en": "Send Message",
+        "th": "ส่งข้อความ"
+    },
+    "contact_sending": {
+        "en": "Sending...",
+        "th": "กำลังส่ง..."
+    },
+    "contact_success_title": {
+        "en": "Message Sent!",
+        "th": "ส่งข้อความแล้ว!"
+    },
+    "contact_success_desc": {
+        "en": "Thank you for reaching out. I'll get back to you as soon as possible.",
+        "th": "ขอบคุณที่ติดต่อมา ฉันจะตอบกลับคุณโดยเร็วที่สุด"
+    },
+    "contact_send_another": {
+        "en": "Send Another",
+        "th": "ส่งอีกข้อความ"
+    },
+    "footer_rights": {
+        "en": "All rights reserved.",
+        "th": "สงวนลิขสิทธิ์ทั้งหมด"
+    },
+    "exp_view_project": {
+        "en": "View Project",
+        "th": "ดูผลงาน"
+    },
+    "exp_freelance": {
+        "en": "Freelance",
+        "th": "รับจ้างอิสระ / Freelance"
+    }
+}
