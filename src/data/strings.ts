@@ -1,0 +1,140 @@
+import type { Loc } from "./content";
+
+const l = (en: string, th: string): Loc => ({ en, th });
+
+/** UI microcopy only. Portfolio content lives in content.ts. */
+export const s = {
+    common: {
+        viewProjects: l("View Projects", "ดูผลงาน"),
+        downloadCV: l("Download CV", "ดาวน์โหลด CV"),
+        hireMe: l("Contact", "ติดต่อ"),
+        openSite: l("View Project", "ดูผลงาน"),
+        openPlayStore: l("Google Play", "Google Play"),
+        details: l("View Details", "ดูรายละเอียด"),
+        back: l("Back", "ย้อนกลับ"),
+        all: l("All", "ทั้งหมด"),
+        copy: l("Copy", "คัดลอก"),
+        copied: l("Copied", "คัดลอกแล้ว"),
+    },
+    home: {
+        eyebrow: l("Available", "พร้อมเริ่มงาน"),
+        aboutTitle: l("About Me", "เกี่ยวกับฉัน"),
+        educationTitle: l("Education", "การศึกษา"),
+        featuredTitle: l("Featured Projects", "ผลงานที่โดดเด่น"),
+        featuredNote: l(
+            "Projects designed, developed and deployed by myself.",
+            "ผลงานที่ออกแบบ พัฒนา และนำขึ้นใช้งานจริงด้วยตัวเอง",
+        ),
+        seeAll: l("View All Projects", "ดูผลงานทั้งหมด"),
+        ctaTitle: l("Let's Connect", "มาเชื่อมต่อกัน"),
+        ctaBody: l(
+            "Have a project in mind or just want to say hi? Feel free to reach out. I'm always open to discussing new opportunities and creative ideas.",
+            "มีโปรเจกต์อยู่ในใจหรือแค่ต้องการทักทาย? ส่งข้อความมาได้เลย ผมเปิดรับการพูดคุยเกี่ยวกับโอกาสใหม่ ๆ และไอเดียสร้างสรรค์เสมอ",
+        ),
+    },
+    experience: {
+        title: l("Experience", "ประสบการณ์"),
+        lead: l(
+            "Work experience and the scope of responsibility in each role.",
+            "ประสบการณ์การทำงานและขอบเขตงานที่รับผิดชอบในแต่ละตำแหน่ง",
+        ),
+        stack: l("Tech Stack", "เทคโนโลยีที่ใช้"),
+    },
+    projects: {
+        title: l("Projects", "ผลงาน"),
+        lead: l(
+            "Projects developed and deployed for real use.",
+            "ผลงานที่พัฒนาและนำขึ้นใช้งานจริง",
+        ),
+        filter: l("Filter", "กรอง"),
+        empty: l("No project matches this filter.", "ไม่มีผลงานที่ตรงกับตัวกรองนี้"),
+        overview: l("Overview", "ภาพรวม"),
+        scope: l("Scope of Work", "ขอบเขตงาน"),
+        stack: l("Tech Stack", "เทคโนโลยีที่ใช้"),
+        role: l("Role", "ตำแหน่ง"),
+        next: l("Next Project", "ผลงานถัดไป"),
+    },
+    skills: {
+        title: l("Technical Skills", "ทักษะทางเทคนิค"),
+        lead: l(
+            "Skills and tools used in day-to-day work, grouped by area and level.",
+            "ทักษะและเครื่องมือที่ใช้ในการทำงาน แบ่งตามกลุ่มงานและระดับความชำนาญ",
+        ),
+        legend: l("Level", "ระดับ"),
+        toolbelt: l("Development Tools", "เครื่องมือในการพัฒนา"),
+        levels: {
+            core: l("Primary", "ใช้งานประจำ"),
+            strong: l("Proficient", "ชำนาญ"),
+            working: l("Basic Knowledge", "มีความรู้พื้นฐาน"),
+        },
+    },
+    contact: {
+        title: l("Contact", "ติดต่อ"),
+        lead: l(
+            "Have a project in mind or just want to say hi? Feel free to reach out.",
+            "มีโปรเจกต์อยู่ในใจหรือแค่ต้องการทักทาย? ส่งข้อความมาได้เลย",
+        ),
+        directTitle: l("Contact", "ช่องทางติดต่อ"),
+        socialTitle: l("Social", "โซเชียล"),
+        availabilityTitle: l("Status", "สถานะ"),
+        name: l("Name", "ชื่อ"),
+        namePlaceholder: l("Your name", "ชื่อของคุณ"),
+        email: l("Email", "อีเมล"),
+        emailPlaceholder: l("you@example.com", "you@example.com"),
+        subject: l("Subject", "หัวข้อ"),
+        subjectPlaceholder: l("Project Inquiry", "สอบถามโปรเจกต์"),
+        message: l("Message", "ข้อความ"),
+        messagePlaceholder: l("Your message here...", "ระบุข้อความของคุณที่นี่..."),
+        send: l("Send Message", "ส่งข้อความ"),
+        sending: l("Sending...", "กำลังส่ง..."),
+        successTitle: l("Message Sent", "ส่งข้อความแล้ว"),
+        successBody: l(
+            "Thank you for reaching out. I'll get back to you as soon as possible.",
+            "ขอบคุณที่ติดต่อมา ผมจะตอบกลับโดยเร็วที่สุด",
+        ),
+        sendAnother: l("Send Another", "ส่งอีกข้อความ"),
+        idle: l("waiting for input", "รอรับข้อมูล"),
+        errorGeneric: l(
+            "Something went wrong. Please email me directly.",
+            "เกิดข้อผิดพลาด กรุณาส่งอีเมลหาผมโดยตรง",
+        ),
+        errorValidation: l("Please check the fields above.", "กรุณาตรวจสอบข้อมูลด้านบน"),
+        errorRate: l("Too many messages. Please try again later.", "ส่งถี่เกินไป กรุณาลองใหม่ภายหลัง"),
+        required: l("Required", "จำเป็นต้องกรอก"),
+        invalidEmail: l("Invalid email format", "รูปแบบอีเมลไม่ถูกต้อง"),
+        tooShort: l("Message is too short", "ข้อความสั้นเกินไป"),
+    },
+    palette: {
+        placeholder: l("Search or type a command", "ค้นหาหรือพิมพ์คำสั่ง"),
+        empty: l("No results.", "ไม่พบผลลัพธ์"),
+        hint: l("open", "เปิด"),
+        groupNav: l("Pages", "หน้า"),
+        groupProjects: l("Projects", "ผลงาน"),
+        groupActions: l("Actions", "การกระทำ"),
+        openCV: l("Open CV (PDF)", "เปิด CV (PDF)"),
+        copyEmail: l("Copy email address", "คัดลอกอีเมล"),
+        openGithub: l("Open GitHub", "เปิด GitHub"),
+        switchLang: l("Switch language", "สลับภาษา"),
+        matrix: l("Matrix mode", "โหมดเมทริกซ์"),
+        select: l("select", "เลือก"),
+    },
+    footer: {
+        rights: l("All rights reserved.", "สงวนลิขสิทธิ์"),
+        built: l("Built with Next.js", "พัฒนาด้วย Next.js"),
+        index: l("Pages", "หน้า"),
+        tip: l("Press", "กด"),
+        tipEnd: l("to search", "เพื่อค้นหา"),
+    },
+    notFound: {
+        title: l("Page Not Found", "ไม่พบหน้านี้"),
+        body: l(
+            "The page you requested does not exist.",
+            "ไม่พบหน้าที่คุณเรียกในระบบ",
+        ),
+        home: l("Back to Home", "กลับหน้าแรก"),
+    },
+    status: {
+        online: l("online", "ออนไลน์"),
+        localTime: l("Bangkok", "กรุงเทพฯ"),
+    },
+};

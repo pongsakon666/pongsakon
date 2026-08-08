@@ -1,64 +1,77 @@
 "use client";
 
-import React, { createContext, useContext, useState, useEffect } from "react";
-import translationsData from "./translations.json";
+import React, { createContext, useCallback, useContext, useSyncExternalStore } from "react";
+import type { Loc, LocList } from "@/data/content";
 
-type Language = "en" | "th";
+export type Lang = "en" | "th";
 
-interface Translations {
-    [key: string]: {
-        en: any;
-        th: any;
-    };
-}
+const STORAGE_KEY = "pk.lang";
+const CHANGE_EVENT = "pk:lang-change";
 
-const translations: Translations = translationsData;
+/**
+ * The language preference lives in localStorage, which is an external store —
+ * so it is read through useSyncExternalStore rather than an effect. The server
+ * snapshot is always "en", which keeps hydration deterministic.
+ */
+const store = {
+    subscribe(onChange: () => void) {
+        window.addEventListener(CHANGE_EVENT, onChange);
+        window.addEventListener("storage", onChange);
+        return () => {
+            window.removeEventListener(CHANGE_EVENT, onChange);
+            window.removeEventListener("storage", onChange);
+        };
+    },
+    get(): Lang {
+        try {
+            return window.localStorage.getItem(STORAGE_KEY) === "th" ? "th" : "en";
+        } catch {
+            return "en";
+        }
+    },
+    set(next: Lang) {
+        try {
+            window.localStorage.setItem(STORAGE_KEY, next);
+        } catch {
+            // private mode — the preference simply won't persist
+        }
+        document.documentElement.lang = next;
+        window.dispatchEvent(new Event(CHANGE_EVENT));
+    },
+};
 
+const serverSnapshot = (): Lang => "en";
 
+type Ctx = {
+    lang: Lang;
+    setLang: (lang: Lang) => void;
+    toggle: () => void;
+    /** Resolve a bilingual string. */
+    tr: (value: Loc) => string;
+    /** Resolve a bilingual string list. */
+    trList: (value: LocList) => string[];
+};
 
-interface LanguageContextType {
-    language: Language;
-    setLanguage: (lang: Language) => void;
-    t: (key: string) => any;
-}
-
-const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
+const LanguageContext = createContext<Ctx | null>(null);
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-    const [language, setLanguage] = useState<Language>("en");
-    const [mounted, setMounted] = useState(false);
+    const lang = useSyncExternalStore(store.subscribe, store.get, serverSnapshot);
 
-    useEffect(() => {
-        const savedLang = localStorage.getItem("language") as Language;
-        if (savedLang) {
-            setLanguage(savedLang);
-        }
-        setMounted(true);
-    }, []);
+    const setLang = useCallback((next: Lang) => store.set(next), []);
+    const toggle = useCallback(() => store.set(store.get() === "en" ? "th" : "en"), []);
 
-    const handleSetLanguage = (lang: Language) => {
-        setLanguage(lang);
-        localStorage.setItem("language", lang);
-    };
-
-    const t = (key: string) => {
-        return translations[key]?.[language] || key;
-    };
-
-    // Avoid hydration mismatch
-    if (!mounted) return null;
+    const tr = useCallback((value: Loc) => value?.[lang] ?? value?.en ?? "", [lang]);
+    const trList = useCallback((value: LocList) => value?.[lang] ?? value?.en ?? [], [lang]);
 
     return (
-        <LanguageContext.Provider value={{ language, setLanguage: handleSetLanguage, t }}>
+        <LanguageContext.Provider value={{ lang, setLang, toggle, tr, trList }}>
             {children}
         </LanguageContext.Provider>
     );
 }
 
 export function useLanguage() {
-    const context = useContext(LanguageContext);
-    if (!context) {
-        throw new Error("useLanguage must be used within a LanguageProvider");
-    }
-    return context;
+    const ctx = useContext(LanguageContext);
+    if (!ctx) throw new Error("useLanguage must be used within <LanguageProvider>");
+    return ctx;
 }
